@@ -1,0 +1,12 @@
+{"question":"桃园结义的三人分别是谁？","reference_answer":"桃园结义的三人是刘备、关羽、张飞。","expected_sources":["三国演义.txt"],"tags":["人物","桃园结义"]}
+{"question":"关羽原来的字是什么，后来改为什么？","reference_answer":"关羽原字长生，后改字云长。","expected_sources":["三国演义.txt"],"tags":["人物","关羽"]}
+{"question":"许劭怎么评价曹操？","reference_answer":"许劭评价曹操为“治世之能臣，乱世之奸雄”。","expected_sources":["三国演义.txt"],"tags":["人物","曹操"]}
+{"question":"刘备最初被任命为安喜县的什么官职？","reference_answer":"刘备被任命为安喜县尉。","expected_sources":["三国演义.txt"],"tags":["刘备","官职"]}
+{"question":"曹操煮酒论英雄时，对坐的人是谁？","reference_answer":"曹操煮酒论英雄时，对坐的人是刘备。","expected_sources":["三国演义.txt"],"tags":["曹操","刘备","典故"]}
+{"question":"关羽在土山约降时提出了哪三条条件？","reference_answer":"关羽提出三条条件：一是只降汉帝，不降曹操；二是请给二位嫂嫂刘备俸禄养赡，外人不得入门；三是一旦得知刘备下落，不论千里万里便要辞曹而去。","expected_sources":["三国演义.txt"],"tags":["关羽","土山约三事"]}
+{"question":"诸葛亮把荆州托付关羽时，叮嘱他的八个字是什么？","reference_answer":"诸葛亮叮嘱关羽的八个字是“北拒曹操，东和孙权”。","expected_sources":["三国演义.txt"],"tags":["诸葛亮","关羽","荆州"]}
+{"question":"单刀赴会时，关羽赴的是谁设下的宴？","reference_answer":"关羽单刀赴会时，赴的是鲁肃设下的宴。","expected_sources":["三国演义.txt"],"tags":["关羽","鲁肃","单刀赴会"]}
+{"question":"关羽败走麦城之后，是被谁擒获的？","reference_answer":"关羽败走麦城之后，是被马忠擒获的。","expected_sources":["三国演义.txt"],"tags":["关羽","麦城"]}
+{"question":"东吴后来把关羽的首级送给了谁？","reference_answer":"东吴后来把关羽的首级送给了曹操。","expected_sources":["三国演义.txt"],"tags":["关羽","东吴","曹操"]}
+{"question":"刘备称帝后，赵云劝他应当先讨伐谁，而不是先伐吴？","reference_answer":"赵云劝刘备应当先讨伐曹魏，而不是先伐吴。","expected_sources":["三国演义.txt"],"tags":["刘备","赵云","伐吴"]}
+{"question":"徐州失守前，张飞为什么会鞭打曹豹？","reference_answer":"因为张飞设宴时强令众官饮酒，曹豹推辞不饮，又提到吕布是自己的女婿，触怒了张飞，所以被张飞鞭打。","expected_sources":["三国演义.txt"],"tags":["张飞","曹豹","徐州"]}

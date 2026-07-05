@@ -1,0 +1,15 @@
+{"question":"曹操行刺董卓失败后，是借什么理由脱身离开相府的？","reference_answer":"曹操借口说要献刀，随后趁机脱身离开相府。","expected_sources":["三国演义.txt"],"tags":["高难","曹操","董卓","细节"]}
+{"question":"曹操错杀吕伯奢一家后，说出的那句著名的话是什么？","reference_answer":"曹操说的是“宁教我负天下人，休教天下人负我”。","expected_sources":["三国演义.txt"],"tags":["高难","曹操","名句","细节"]}
+{"question":"辕门射戟时，吕布实际上是在替谁解谁的围？","reference_answer":"吕布是在替刘备解纪灵之围。","expected_sources":["三国演义.txt"],"tags":["高难","吕布","刘备","纪灵","易混"]}
+{"question":"关羽过五关斩六将来到古城后，张飞最终凭什么相信他不是来捉刘备的？","reference_answer":"张飞最终因关羽斩了追来的蔡阳，才相信他不是来捉刘备的。","expected_sources":["三国演义.txt"],"tags":["高难","关羽","张飞","古城","多跳"]}
+{"question":"徐庶离开刘备之前，向刘备推荐了哪位人物？","reference_answer":"徐庶离开刘备之前，向刘备推荐了诸葛亮。","expected_sources":["三国演义.txt"],"tags":["高难","徐庶","诸葛亮","人物"]}
+{"question":"庞统给刘备献入川三策时，刘备最后采用的是哪一策？","reference_answer":"刘备最后采用的是中计，即假称回荆州，诱杨怀、高沛来送行并将其擒杀，然后夺取关隘进兵。","expected_sources":["三国演义.txt"],"tags":["高难","庞统","刘备","入川","多跳"]}
+{"question":"赤壁大战前，去曹营诈降并献连环计的人是谁？","reference_answer":"去曹营诈降并献连环计的人是庞统。","expected_sources":["三国演义.txt"],"tags":["高难","赤壁","庞统","计策"]}
+{"question":"潼关之战中，曹操“割须弃袍”是为了躲避谁的追杀？","reference_answer":"曹操“割须弃袍”是为了躲避马超的追杀。","expected_sources":["三国演义.txt"],"tags":["高难","曹操","马超","潼关"]}
+{"question":"关羽水淹七军之后，擒获了于禁，同时斩杀了谁？","reference_answer":"关羽水淹七军之后，擒获于禁，并斩杀了庞德。","expected_sources":["三国演义.txt"],"tags":["高难","关羽","于禁","庞德","易混"]}
+{"question":"诸葛亮挥泪斩马谡，是因为哪一场关键战事失利？","reference_answer":"诸葛亮挥泪斩马谡，是因为街亭失守。","expected_sources":["三国演义.txt"],"tags":["高难","诸葛亮","马谡","街亭"]}
+{"question":"空城计时，司马懿为什么最终选择退兵？","reference_answer":"司马懿因素知诸葛亮谨慎，不敢相信空城无备，怀疑城中有伏兵，所以最终退兵。","expected_sources":["三国演义.txt"],"tags":["高难","诸葛亮","司马懿","空城计","推理"]}
+{"question":"刘备白帝城托孤时，如果阿斗不才，他对诸葛亮说可以怎么办？","reference_answer":"刘备对白帝城托孤时对诸葛亮说，如果阿斗不才，君可自取。","expected_sources":["三国演义.txt"],"tags":["高难","刘备","诸葛亮","白帝城","细节"]}
+{"question":"赵云长坂坡救阿斗时，所用的那口从曹军手中夺来的宝剑叫什么名字？","reference_answer":"赵云长坂坡救阿斗时夺来的宝剑名叫青釭剑。","expected_sources":["三国演义.txt"],"tags":["高难","赵云","长坂坡","宝剑","细节"]}
+{"question":"第一次北伐时，主动请命并立军令状去守街亭的人是谁？","reference_answer":"第一次北伐时，主动请命并立军令状去守街亭的人是马谡。","expected_sources":["三国演义.txt"],"tags":["高难","北伐","马谡","街亭"]}
+{"question":"华容道上，最后放走曹操的人是谁？","reference_answer":"华容道上最后放走曹操的人是关羽。","expected_sources":["三国演义.txt"],"tags":["高难","华容道","曹操","关羽"]}

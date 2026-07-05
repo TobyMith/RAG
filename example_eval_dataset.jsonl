@@ -1,0 +1,4 @@
+{"question":"年假怎么申请？","reference_answer":"员工至少提前一周在 OA 系统提交申请，然后依次经过直属领导、部门负责人审批，并由 HR 备案确认。","expected_sources":["employee_leave_policy.md"],"tags":["process","leave"]}
+{"question":"入职3年有多少天年假？","reference_answer":"入职满3年每年15天年假。","expected_sources":["employee_leave_policy.md"],"tags":["policy","leave"]}
+{"question":"年假可以结转吗？","reference_answer":"可以，当年度未休年假最多结转5天到下一年度，并需在次年3月31日前使用完毕。","expected_sources":["employee_leave_policy.md"],"tags":["policy","carryover"]}
+{"question":"离职时未休年假怎么处理？","expected_sources":["employee_leave_policy.md"],"tags":["policy","compensation"]}

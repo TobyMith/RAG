@@ -1,0 +1,3 @@
+{"question":"徐庶离开刘备之前，向刘备推荐了哪位人物？","reference_answer":"诸葛亮（字孔明）","expected_sources":["三国演义.txt"],"tags":["简单","人物","推荐"]}
+{"question":"第一次北伐时，主动请命并立军令状去守街亭的人是谁？","reference_answer":"马谡","expected_sources":["三国演义.txt"],"tags":["中等","北伐","街亭"]}
+{"question":"庞统给刘备献入川三策时，刘备最后采用的是哪一策？","reference_answer":"中计","expected_sources":["三国演义.txt"],"tags":["困难","入川三策","庞统"]}

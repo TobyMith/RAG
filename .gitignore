@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/
+MaxKB/logs/
+.agents/
+.codex/
