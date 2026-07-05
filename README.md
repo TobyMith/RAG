@@ -51,4 +51,3 @@ export EVAL_MODEL="$OPENAI_MODEL"
 - `--token-policy balanced`
 - `--answer-style concise`
 - `--top-k 4`
-
